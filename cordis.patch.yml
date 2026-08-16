@@ -1,0 +1,6 @@
+# dsh-nailong-fly bundle patch: mounts the plugin row so the loader applies
+# the (no-op) server half and the client-modules scan discovers the dsh.client
+# declaration, serving /plugins/dsh-nailong-fly/client.js to the web shell.
+- insert:
+    - id: dsh-nailong-fly
+      name: dsh-nailong-fly
